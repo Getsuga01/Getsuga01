@@ -124,21 +124,3 @@
 
 ---
 
-## 🐍 The Serpent Devours the Grid
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Getsuga01/Getsuga01/output/snake-dark.svg" />
-    <img alt="Contribution snake" width="100%" src="https://raw.githubusercontent.com/Getsuga01/Getsuga01/output/snake.svg" />
-  </picture>
-</div>
-
-> *The snake feeds on commits. Light the bonfire of a new pull request and it shall grow.*
-
----
-
-<div align="center">
-
-**✦ &nbsp;"Well done, Tarnished. May the flame guide your commits."&nbsp; ✦**
-
-</div>
