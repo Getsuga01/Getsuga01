@@ -24,27 +24,29 @@
 
 ---
 
-## 🏗️ **Portfolio: 11 Production-Grade Systems**
+## 🚀 **Top Projects (15 Production-Grade Systems)**
 
-Senior-level engineering across **Java, .NET, Python, Go, Terraform** demonstrating distributed systems, platform engineering, AI/ML, streaming, and GitOps.
-
-| # | Project | Repository | Stack | Focus |
-|---|---------|------------|-------|-------|
-| **1** | **Order Orchestration** | [getsuga01/order-orchestration](https://github.com/Getsuga01/order-orchestration) | Java 21, Spring Boot 3, Kafka, PostgreSQL | Distributed saga, outbox pattern, idempotency, circuit breaker, distributed tracing |
-| **2** | **API Gateway Platform** | [getsuga01/api-gateway-platform](https://github.com/Getsuga01/api-gateway-platform) | .NET 9, Minimal APIs, MediatR, Polly | JWT/API Key auth, rate limiting, OpenAPI v1/v2, resilience, observability |
-| **3** | **RAG Document Assistant** | [getsuga01/rag-assistant](https://github.com/Getsuga01/rag-assistant) | Python 3.11, FastAPI, pgvector, Ollama | RAG with guardrails, golden-set eval, cost tracking, quotas, human-in-the-loop |
-| **4** | **Telemetry Pipeline** | [getsuga01/telemetry-pipeline](https://github.com/Getsuga01/telemetry-pipeline) | Go 1.26, Redis Streams, Prometheus | High-throughput ingestion, backpressure, tumbling windows, Z-score/EWMA anomaly detection, k6 |
-| **5** | **Delivery Platform** | [getsuga01/delivery-platform](https://github.com/Getsuga01/delivery-platform) | OpenTofu, Helm, ArgoCD, OPA | Kind clusters, GitOps, observability stack (OTel/Prom/Grafana/Loki/Tempo), policy-as-code |
-| **6** | **Radar CNPJ Alfa** | [getsuga01/radar-cnpj-alfa](https://github.com/Getsuga01/radar-cnpj-alfa) | Python 3.11, FastAPI, ClickHouse | CNPJ detection in code/CSV/SQL, multi-detector, metrics, CLI |
-| **7** | **Previsão de Atraso** | [getsuga01/previsao-atraso](https://github.com/Getsuga01/previsao-atraso) | Python 3.11, LightGBM, Prefect, SQLite | ML pipeline with temporal split, feature store, MLflow, serving API |
-| **8** | **Tira Dúvidas** | [getsuga01/tira-duvidas](https://github.com/Getsuga01/tira-duvidas) | Python 3.11, FastAPI, LangGraph | QA agent with RAG, evaluation, MCP tools |
-| **9** | **NotaCerta** | [getsuga01/notacerta](https://github.com/Getsuga01/notacerta) | Python 3.11, FastAPI | NF-e validation service, rule engine |
-| **10** | **Ponte** | [getsuga01/ponte](https://github.com/Getsuga01/ponte) | Python 3.11, FastAPI | ERP/CRM sync service, event-driven |
-| **11** | **Assistente Contas a Pagar** | [getsuga01/assistente-contas-pagar](https://github.com/Getsuga01/assistente-contas-pagar) | Python 3.11, LangGraph, MCP | NF-e/boleto processing, human approval, Langfuse, RAGAS |
+| # | Project | Stack | Description |
+|---|---------|-------|-------------|
+| **1** | [**order-orchestration**](https://github.com/Getsuga01/order-orchestration) | Java 21, Spring Boot 3, Kafka, PostgreSQL | Distributed saga, outbox pattern, idempotency, circuit breaker, distributed tracing |
+| **2** | [**api-gateway-platform**](https://github.com/Getsuga01/api-gateway-platform) | .NET 9, Minimal APIs, MediatR, Polly | JWT/API Key auth, rate limiting, OpenAPI v1/v2, resilience, observability |
+| **3** | [**rag-assistant**](https://github.com/Getsuga01/rag-assistant) | Python 3.11, FastAPI, pgvector, Ollama | RAG with guardrails, golden-set eval, cost tracking, quotas, human-in-the-loop |
+| **4** | [**telemetry-pipeline**](https://github.com/Getsuga01/telemetry-pipeline) | Go 1.26, Redis Streams, Prometheus | High-throughput ingestion, backpressure, tumbling windows, Z-score/EWMA anomaly detection, k6 |
+| **5** | [**delivery-platform**](https://github.com/Getsuga01/delivery-platform) | OpenTofu, Helm, ArgoCD, OPA | Kind clusters, GitOps, observability stack (OTel/Prom/Grafana/Loki/Tempo), policy-as-code |
+| **6** | [**radar-cnpj-alfa**](https://github.com/Getsuga01/radar-cnpj-alfa) | Python 3.11, FastAPI, ClickHouse | CNPJ detection in code/CSV/SQL, multi-detector, metrics, CLI |
+| **7** | [**previsao-atraso**](https://github.com/Getsuga01/previsao-atraso) | Python 3.11, LightGBM, Prefect, SQLite | ML pipeline with temporal split, feature store, MLflow, serving API |
+| **8** | [**tira-duvidas**](https://github.com/Getsuga01/tira-duvidas) | Python 3.11, FastAPI, LangGraph | QA agent with RAG, evaluation, MCP tools |
+| **9** | [**notacerta**](https://github.com/Getsuga01/notacerta) | Python 3.11, FastAPI | NF-e validation service, rule engine |
+| **10** | [**ponte**](https://github.com/Getsuga01/ponte) | Python 3.11, FastAPI | ERP/CRM sync service, event-driven |
+| **11** | [**assistente-contas-pagar**](https://github.com/Getsuga01/assistente-contas-pagar) | Python 3.11, LangGraph, MCP | NF-e/boleto processing, human approval, Langfuse, RAGAS |
+| **12** | [**erp-data-platform**](https://github.com/Getsuga01/erp-data-platform) | TypeScript, ETL, SQLite, MCP | Star schema, text-to-SQL copilot, LGPD/DSAR, data quality gates |
+| **13** | [**erp-campo**](https://github.com/Getsuga01/erp-campo) | Python, Oracle, Dead-letter queue | Campo→ERP integration, reconciliation dashboard, simulator ⭐ |
+| **14** | [**techfix-erp**](https://github.com/Getsuga01/techfix-erp) | TypeScript, React, FSM, RBAC | Electronics repair ERP, PDF reports, service management |
+| **15** | [**agent-skills-catalog**](https://github.com/Getsuga01/agent-skills-catalog) | JavaScript, MCP, OpenCode | 341 skills, 13 AI agents, skill catalog for developers |
 
 ---
 
-## 🏆 **Architecture Highlights**
+## 🏗️ **Architecture Highlights**
 
 ### Cross-Cutting Concerns (All Projects)
 - **Observability**: OpenTelemetry (traces + metrics), W3C TraceContext, structured JSON logging
